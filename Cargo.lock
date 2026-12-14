@@ -4134,7 +4134,7 @@ dependencies = [
 
 [[package]]
 name = "signal-tui"
-version = "1.4.1"
+version = "1.4.2"
 dependencies = [
  "chat-tui-core",
  "chrono",
