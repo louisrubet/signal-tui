@@ -564,8 +564,8 @@ dependencies = [
 
 [[package]]
 name = "chat-tui-core"
-version = "1.12.1"
-source = "git+https://github.com/louisrubet/chat-tui-core?tag=v1.12.1#839a4189ffd830474b0343129bdefb649821f429"
+version = "1.14.0"
+source = "git+https://github.com/louisrubet/chat-tui-core?tag=v1.14.0#3e5bc0598f42f87ab46b175279b449e49cdfa738"
 dependencies = [
  "arboard",
  "base64 0.22.1",
